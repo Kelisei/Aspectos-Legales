@@ -1,3 +1,8 @@
+<!-- plan-2021 -->
+> 📚 **Plan 2021 · Lic. en Sistemas** · Optativa / complementaria
+> [Índice del repo](INDICE.md) · [Índice central](https://github.com/Kelisei/facultad#plan-2021)
+<!-- /plan-2021 -->
+
 <p align="center">
   <img src="assets/legal-office.gif" width="360" alt="Cuando el contrato dice ‘a título gratuito’">
 </p>
