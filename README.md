@@ -58,6 +58,14 @@ Resumen de **Aspectos Legales de la Informática** armado directamente desde el 
 
 Material de estudio, no asesoramiento legal. Las leyes, artículos y jurisprudencia pueden haber cambiado después del material base. Si el docente dijo otra cosa en clase, gana el docente.
 
+## Material extra
+
+- [`material/segundo_parcial_ideas.pdf`](material/segundo_parcial_ideas.pdf) — guía del segundo parcial.
+- [`material/autoevaluaciones/`](material/autoevaluaciones/) — datos, delitos, internet y licencias.
+- [`material/respuestas_parciales_viejos_28p.pdf`](material/respuestas_parciales_viejos_28p.pdf) — respuestas de parciales viejos.
+- [`material/respuestas_parciales_viejos_18p.pdf`](material/respuestas_parciales_viejos_18p.pdf) — versión anterior.
+- [`material/analisis_segundo_parcial.txt`](material/analisis_segundo_parcial.txt) — análisis de preguntas.
+
 ---
 
 Parte del [índice de la facultad](https://github.com/Kelisei/facultad).

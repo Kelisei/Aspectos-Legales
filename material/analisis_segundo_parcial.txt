@@ -1,0 +1,94 @@
+Aquí tienes las respuestas correctas para cada una de las preguntas de la autoevaluación basándonos en la legislación argentina (como la Ley de Protección de Datos Personales 25.326, la Ley de Firma Digital 25.506, el Código Penal y fallos de la Corte Suprema) y los conceptos de licenciamiento de software:
+
+### Resolución de la Autoevaluación
+
+**1- Una licencia no propietaria se encuentra definida por**
+
+* **Respuesta:** El acceso en el código fuente.
+
+
+* *Justificación:* El software libre o de código abierto (no propietario) tiene como requisito técnico ineludible la disponibilidad y el acceso al código fuente, garantizando así a los usuarios las libertades de estudiar, modificar y distribuir el programa.
+
+**2- Si un programa que llama a una biblioteca licenciada mediante LGPL implica que**
+
+* **Respuesta:** Se mantiene la independencia de ambos programas.
+
+
+* *Justificación:* La licencia LGPL (Lesser General Public License) es menos restrictiva que la GPL tradicional. Permite que un software (incluso privativo o con otras licencias) se enlace a la biblioteca LGPL sin verse obligado a "heredar" o adoptar dicha licencia para el programa principal.
+
+**3- La firma digital mantiene las siguientes presunciones**
+
+* **Respuesta:** Autoría e Integridad.
+
+
+* *Justificación:* Según los Artículos 7 y 8 de la Ley de Firma Digital (Ley 25.506), un documento firmado digitalmente goza de dos presunciones legales: proviene de quien dice haberlo firmado (presunción de autoría) y no ha sido alterado desde el momento de la firma (presunción de integridad).
+
+**4- Según el Fallo Belen Rodriguez, la responsabilidad de los buscadores y hostings es**
+
+* **Respuesta:** Subjetiva.
+
+
+* *Justificación:* En este histórico fallo, la Corte Suprema de Justicia determinó que los intermediarios de internet no tienen una responsabilidad "objetiva" (por el solo hecho de indexar o alojar). Tienen responsabilidad "subjetiva", lo que significa que solo deben responder si toman conocimiento efectivo de que un contenido es ilícito y no actúan de forma diligente para bloquearlo o retirarlo.
+
+**5- El click and warp agreement tiene como requisito**
+
+* **Respuesta:** El acceso a los términos y condiciones que se va a aceptar.
+
+
+* *Justificación:* Para que el consentimiento sea válido en este tipo de contratos electrónicos (Clickwrap), el usuario debe tener la posibilidad real de acceder y revisar los términos y condiciones *antes* de manifestar su voluntad haciendo clic en "Acepto".
+
+**6- La tenencia simple de pornografía infantil actualmente**
+
+* **Respuesta:** Es una figura atenuada de la tenencia con fines de distribución.
+
+
+* *Justificación:* En el Código Penal Argentino (Art. 128), la mera tenencia (tenencia simple) en la computadora o dispositivos propios está penada, pero cuenta con una pena de prisión menor (atenuada) en comparación a si dicha tenencia tuviera fines de comercialización, producción o distribución.
+
+**7- El delito de acceso no autorizado tiene como caracteristica**
+
+* **Respuesta:** Es un delito subsidiario: Solo se configura si no se comete otro delito previsto en el código.
+
+
+* *Justificación:* El Artículo 153 bis del Código Penal que castiga el "hacking" o acceso ilegítimo, indica en su texto: "si no resultare un delito más severamente penado". Por ende, si el acceso se utiliza para cometer un fraude mayor (estafa), se aplica la pena mayor, actuando este artículo como subsidiario.
+
+**8- El número de teléfono es un dato mínimo de identificación de una persona**
+
+* **Respuesta:** Falso.
+
+
+* *Justificación:* (Como vimos en la pregunta de la imagen anterior). Los datos mínimos previstos por la Ley 25.326 se limitan a DNI, nombre, ocupación, fecha de nacimiento, etc. El teléfono es un dato de contacto que facilita un acceso más íntimo al titular, requiriendo consentimiento.
+
+**9- Los datos médicos no pueden ser recolectados por particulares por principio general**
+
+* **Respuesta:** Verdadero.
+
+
+* *Justificación:* Los datos médicos relativos a la salud física o mental son "datos sensibles". Por regla general, su tratamiento está prohibido para particulares, a menos que medie el consentimiento expreso y fundamentado del titular, o que los recolecten establecimientos médicos según las excepciones legales.
+
+**10- Los datos disociados se rigen por la ley de bancos de datos**
+
+* **Respuesta:** Falso.
+
+
+* *Justificación:* (Como vimos en la imagen anterior). Al ser anonimizados y no poder ser asociados a una persona, dejan de ser "datos personales" y pierden el amparo restrictivo de esta ley.
+
+**11- Ley de bancos de datos guarda silencio sobre la responsabilidad civil de los titulares de bancos de datos**
+
+* **Respuesta:** Falso.
+
+
+* *Justificación:* (Como vimos en la imagen anterior). La Ley de Protección de Datos Personales establece obligaciones y penalidades claras respecto a la responsabilidad civil de quienes administran las bases de datos si provocan daños a los titulares.
+
+**12- Los datos sensibles no pueden ser recolectados salvo excepciones previstas por la ley**
+
+* **Respuesta:** Verdadero.
+
+
+* *Justificación:* Ninguna persona puede ser obligada a proveer datos sensibles. Solo pueden ser recolectados si existen razones de interés general autorizadas por ley, con finalidades específicas, o bajo el estricto consentimiento del titular (Art. 7, Ley 25.326).
+
+**13- No es necesaria la autorización para recabar los datos si tacitamente el titular de los datos presta su conformidad**
+
+* **Respuesta:** Falso.
+
+
+* *Justificación:* En la legislación argentina sobre protección de datos, el consentimiento del usuario para figurar en una base de datos debe ser libre, expreso e informado. El consentimiento "tácito" no es un mecanismo válido para autorizar la recolección y tratamiento de la información personal en la gran mayoría de los casos.
