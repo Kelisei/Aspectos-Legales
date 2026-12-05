@@ -17,6 +17,13 @@
 - `material/respuestas_parciales_viejos_28p.pdf`
 - `material/analisis_segundo_parcial.txt`
 
+## Parciales
+
+- [Segundo parcial: ideas](material/segundo_parcial_ideas.pdf)
+- [Respuestas de parciales viejos (28 págs.)](material/respuestas_parciales_viejos_28p.pdf)
+- [Análisis del segundo parcial](material/analisis_segundo_parcial.txt)
+- [Autoevaluaciones](material/autoevaluaciones/)
+
 ## Correlativas
 
 Sin correlativas previas registradas.
