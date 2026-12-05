@@ -63,7 +63,6 @@ Material de estudio, no asesoramiento legal. Las leyes, artículos y jurispruden
 - [`material/segundo_parcial_ideas.pdf`](material/segundo_parcial_ideas.pdf) — guía del segundo parcial.
 - [`material/autoevaluaciones/`](material/autoevaluaciones/) — datos, delitos, internet y licencias.
 - [`material/respuestas_parciales_viejos_28p.pdf`](material/respuestas_parciales_viejos_28p.pdf) — respuestas de parciales viejos.
-- [`material/respuestas_parciales_viejos_18p.pdf`](material/respuestas_parciales_viejos_18p.pdf) — versión anterior.
 - [`material/analisis_segundo_parcial.txt`](material/analisis_segundo_parcial.txt) — análisis de preguntas.
 
 ---
